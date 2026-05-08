@@ -1,9 +1,8 @@
 # 📱 Agendei — Aplicativo de Agendamentos
 
-## 👥 Equipe Estrelinhas
-- João Lucas da Silva Marques
-- Hadassa Luiza da Silva Felipe
-- Thaymon Kaio Silva Pinheiro
+## 👥 Equipe Taegi
+- Mayra Letícia Nogueira de Sousa
+- Nara Kathellen Peixoto Garantizado
 
 ---
 
